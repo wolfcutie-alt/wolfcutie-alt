@@ -12,12 +12,6 @@
 <p align="center">
   <a href="https://discord.gg/7xJsZMhG"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/></a>
   <a href="https://www.linkedin.com/in/trung-doan-95955a210/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <!--
-    TODO: the old Facebook and TikTok links had spaces in them ("Doan Trung"),
-    so they never worked. Put your real handle after the last slash and uncomment the badge you want.
-  <a href="https://www.facebook.com/YOUR-HANDLE"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
-  <a href="https://www.tiktok.com/@YOUR-HANDLE"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/></a>
-  -->
   <img src="https://visitcount.itsvg.in/api?id=Nathan-web24&icon=0&color=3" alt="Profile views"/>
 </p>
 
